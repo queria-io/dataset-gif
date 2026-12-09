@@ -12,7 +12,7 @@ select
     nullif(data_url, '') as data_url,
     nullif(data_format, '') as data_format,
     nullif(description, '') as description,
-    nullif(web_page, '') as web_page,
+    nullif(web_page, '') as web_page_url,
     nullif(publisher, '') as publisher,
     source_sheet,
     cast(source_row as integer) as source_row
