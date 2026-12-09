@@ -1,10 +1,18 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: コアデータモデルの項目
-description: |-
-  GIF のコアデータモデルの項目です。1 行が 1 クラス（個人・法人・住所・施設など）の 1 項目です。
+title:
+  ja: コアデータモデルの項目
+  en: Core Data Model items
+description:
+  ja: |-
+    GIF のコアデータモデルの項目です。1 行が 1 クラス（個人・法人・住所・施設など）の 1 項目です。
 
-  - 同じ英語名（name など）が複数のクラスに出てきます
-  - 拡張項目（section = extension）は item_number が NULL です
+    - 同じ英語名（name など）が複数のクラスに出てきます
+    - 拡張項目（section = extension）は item_number が NULL です
+  en: |-
+    The items of the GIF Core Data Model. One row is one item of one class (individual, corporation, address, facility, and so on).
+
+    - The same English name (such as name) appears in several classes.
+    - Extension items (section = extension) have a NULL item_number.
 sources: ['430_']
 columns:
   - name: version

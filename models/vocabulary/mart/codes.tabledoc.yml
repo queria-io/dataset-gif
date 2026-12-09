@@ -1,9 +1,16 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: コード一覧
-description: |-
-  GIF のコアデータモデルが形式として使うコード一覧です。1 行が 1 コード一覧の 1 値です。
+title:
+  ja: コード一覧
+  en: Code lists
+description:
+  ja: |-
+    GIF のコアデータモデルが形式として使うコード一覧です。1 行が 1 コード一覧の 1 値です。
 
-  - vocabulary.terms の format が「pcd:性別コード一覧（コード）」のように指すのがこの一覧です
+    - vocabulary.terms の format が「pcd:性別コード一覧（コード）」のように指すのがこの一覧です
+  en: |-
+    The code lists that the GIF Core Data Model uses as value formats. One row is one value of one code list.
+
+    - The format column of vocabulary.terms refers to these lists, for example "pcd:性別コード一覧（コード）" (pcd: sex code list, code).
 sources:
   - id: '430_'
     url: https://github.com/digital-go-jp/GIF/tree/main/430_コアデータモデル
