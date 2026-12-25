@@ -18,38 +18,78 @@ sources:
     url: https://github.com/digital-go-jp/GIF/tree/main/490_その他
 columns:
   - name: version
-    title: バージョン
+    title:
+      ja: バージョン
+      en: Version
   - name: source_path
-    title: 取り込み元のファイル
+    title:
+      ja: 取り込み元のファイル
+      en: Imported source file
   - name: field
-    title: 分野
-    description: 原典のシート名。個人・法人・行政・住所・地域・国土・医療など
+    title:
+      ja: 分野
+      en: Field
+    description:
+      ja: 原典のシート名。個人・法人・行政・住所・地域・国土・医療など
+      en: Sheet name in the source. Individuals, corporations, government, addresses, regions, national land, medical care, etc.
     dimension: categorical
   - name: item_number
-    title: 分野内の番号
-    description: 分野の中の並び順。取り込み時に振り直しています
+    title:
+      ja: 分野内の番号
+      en: Number within the field
+    description:
+      ja: 分野の中の並び順。取り込み時に振り直しています
+      en: Sort order within the field. Renumbered at import
   - name: category
-    title: 分類
+    title:
+      ja: 分類
+      en: Classification
     dimension: categorical
   - name: name
-    title: 名前
+    title:
+      ja: 名前
+      en: Name
   - name: data_url
-    title: データの URL
-    description: コード表の URL。「非公開」など URL でない値もあります
+    title:
+      ja: データの URL
+      en: Data URL
+    description:
+      ja: コード表の URL。「非公開」など URL でない値もあります
+      en: URL of the code table. Some values are not URLs, such as "非公開" (not public)
   - name: data_format
-    title: データ形式
+    title:
+      ja: データ形式
+      en: Data format
   - name: description
-    title: 説明
+    title:
+      ja: 説明
+      en: Description
   - name: web_page_url
-    title: 公開ウェブページ
+    title:
+      ja: 公開ウェブページ
+      en: Public web page
   - name: publisher
-    title: 公表組織名
+    title:
+      ja: 公表組織名
+      en: Name of publishing organization
   - name: source_sheet
-    title: 元のシート
-    description: この行を読んだ Excel のシート名です
+    title:
+      ja: 元のシート
+      en: Source sheet
+    description:
+      ja: この行を読んだ Excel のシート名です
+      en: Name of the Excel sheet from which this row was read
   - name: source_row
-    title: 元の行番号
-    description: この行を読んだシートの行番号です（Excel の行番号と同じ、1 始まり）
+    title:
+      ja: 元の行番号
+      en: Source row number
+    description:
+      ja: この行を読んだシートの行番号です（Excel の行番号と同じ、1 始まり）
+      en: Row number of the sheet from which this row was read (same as the Excel row number, starting at 1)
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files
