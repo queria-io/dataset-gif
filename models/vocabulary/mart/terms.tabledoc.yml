@@ -16,45 +16,97 @@ description:
 sources: ['430_']
 columns:
   - name: version
-    title: バージョン
-    description: 取り込んだ GIF のタグ（v2.4 など）
+    title:
+      ja: バージョン
+      en: Version
+    description:
+      ja: 取り込んだ GIF のタグ（v2.4 など）
+      en: Tag of the GIF that was imported (v2.4, etc.)
   - name: source_path
-    title: 取り込み元のファイル
+    title:
+      ja: 取り込み元のファイル
+      en: Imported source file
   - name: class_name
-    title: クラス
-    description: 原典のシート名。個人・法人・住所・施設など
+    title:
+      ja: クラス
+      en: Class
+    description:
+      ja: 原典のシート名。個人・法人・住所・施設など
+      en: Sheet name in the source. Individuals, corporations, addresses, facilities, etc.
     dimension: categorical
   - name: section
-    title: 区分
-    description: base（基礎項目）か extension（拡張項目）
+    title:
+      ja: 区分
+      en: Category
+    description:
+      ja: base（基礎項目）か extension（拡張項目）
+      en: base (base item) or extension (extension item)
     dimension: categorical
   - name: item_number
-    title: 項目番号
-    description: クラスの中の原典の No.。拡張項目は NULL
+    title:
+      ja: 項目番号
+      en: Item number
+    description:
+      ja: クラスの中の原典の No.。拡張項目は NULL
+      en: No. in the original source within the class. NULL for extension items
   - name: term_ja
-    title: 項目名
+    title:
+      ja: 項目名
+      en: Item name
   - name: term_en
-    title: 項目名（英語）
-    description: 原典の英語名（camelCase）
+    title:
+      ja: 項目名（英語）
+      en: Item name (English)
+    description:
+      ja: 原典の英語名（camelCase）
+      en: English name in the source (camelCase)
   - name: snake_case_name
-    title: 項目名（snake_case）
-    description: term_en を snake_case にしたもの。Queria の列名の基準
+    title:
+      ja: 項目名（snake_case）
+      en: Item name (snake_case)
+    description:
+      ja: term_en を snake_case にしたもの。Queria の列名の基準
+      en: term_en converted to snake_case. The basis for Queria column names
   - name: description
-    title: 説明
+    title:
+      ja: 説明
+      en: Description
   - name: format
-    title: 形式
-    description: "文字列・数値など。pcd: で始まるものは vocabulary.codes を指します"
+    title:
+      ja: 形式
+      en: Format
+    description:
+      ja: "文字列・数値など。pcd: で始まるものは vocabulary.codes を指します"
+      en: 'String, number, etc. Values starting with pcd: refer to vocabulary.codes'
   - name: example
-    title: 記入例
+    title:
+      ja: 記入例
+      en: Entry example
   - name: reference
-    title: 参考元
-    description: 名称や形式の参考にした語彙（IMI、schema.org など）
+    title:
+      ja: 参考元
+      en: Reference source
+    description:
+      ja: 名称や形式の参考にした語彙（IMI、schema.org など）
+      en: Vocabulary referenced for names and formats (IMI, schema.org, etc.)
   - name: source_sheet
-    title: 元のシート
-    description: この行を読んだ Excel のシート名です
+    title:
+      ja: 元のシート
+      en: Source sheet
+    description:
+      ja: この行を読んだ Excel のシート名です
+      en: Name of the Excel sheet from which this row was read
   - name: source_row
-    title: 元の行番号
-    description: この行を読んだシートの行番号です（Excel の行番号と同じ、1 始まり）
+    title:
+      ja: 元の行番号
+      en: Source row number
+    description:
+      ja: この行を読んだシートの行番号です（Excel の行番号と同じ、1 始まり）
+      en: Row number of the sheet from which this row was read (same as the Excel row number, starting at 1)
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files

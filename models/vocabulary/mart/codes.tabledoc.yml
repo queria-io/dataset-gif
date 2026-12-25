@@ -16,34 +16,72 @@ sources:
     url: https://github.com/digital-go-jp/GIF/tree/main/430_コアデータモデル
 columns:
   - name: version
-    title: バージョン
+    title:
+      ja: バージョン
+      en: Version
   - name: source_path
-    title: 取り込み元のファイル
+    title:
+      ja: 取り込み元のファイル
+      en: Imported source file
   - name: code_list_no
-    title: コード一覧番号
+    title:
+      ja: コード一覧番号
+      en: Code list number
   - name: code_list_name
-    title: コード一覧名称
+    title:
+      ja: コード一覧名称
+      en: Code list name
     dimension: categorical
   - name: code_list_name_en
-    title: コード一覧名称（英語）
+    title:
+      ja: コード一覧名称（英語）
+      en: Code list name (English)
   - name: code_list_description
-    title: コード一覧の説明
-    description: コード一覧そのものの説明。準拠する規格や出典
+    title:
+      ja: コード一覧の説明
+      en: Description of the code list
+    description:
+      ja: コード一覧そのものの説明。準拠する規格や出典
+      en: Description of the code list itself. Standards complied with and sources
   - name: code
-    title: コード
-    description: Code 値。数字も文字列で持ちます
+    title:
+      ja: コード
+      en: Code
+    description:
+      ja: Code 値。数字も文字列で持ちます
+      en: Code value. Numbers are also held as strings
   - name: value
-    title: 名称
-    description: Value 値
+    title:
+      ja: 名称
+      en: Name
+    description:
+      ja: Value 値
+      en: Value
   - name: description
-    title: 説明
-    description: 値ごとの説明
+    title:
+      ja: 説明
+      en: Description
+    description:
+      ja: 値ごとの説明
+      en: Description of each value
   - name: source_sheet
-    title: 元のシート
-    description: この行を読んだ Excel のシート名です
+    title:
+      ja: 元のシート
+      en: Source sheet
+    description:
+      ja: この行を読んだ Excel のシート名です
+      en: Name of the Excel sheet from which this row was read
   - name: source_row
-    title: 元の行番号
-    description: この行を読んだシートの行番号です（Excel の行番号と同じ、1 始まり）
+    title:
+      ja: 元の行番号
+      en: Source row number
+    description:
+      ja: この行を読んだシートの行番号です（Excel の行番号と同じ、1 始まり）
+      en: Row number of the sheet from which this row was read (same as the Excel row number, starting at 1)
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+      en: SHA-256 of the file from which this row was read. Corresponds to sha256 in source_files
