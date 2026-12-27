@@ -14,14 +14,24 @@ description:
     Source: Digital Agency "Government Interoperability Framework (GIF)". Processed by Queria.
 image: cover.png
 topics:
-  - 語彙
-  - メタデータ
-  - データ標準
-  - コード
-  - データモデル
-  - デジタル庁
-  - GIF
-  - 政府相互運用性フレームワーク
+  ja:
+    - 語彙
+    - メタデータ
+    - データ標準
+    - コード
+    - データモデル
+    - デジタル庁
+    - GIF
+    - 政府相互運用性フレームワーク
+  en:
+    - vocabulary
+    - metadata
+    - data standards
+    - codes
+    - data models
+    - Digital Agency
+    - GIF
+    - Government Interoperability Framework
 language: ja
 licenses:
   - CC-BY-4.0
