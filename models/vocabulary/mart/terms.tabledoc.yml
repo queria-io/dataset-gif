@@ -13,6 +13,7 @@ description:
 
     - The same English name (such as name) appears in several classes.
     - Extension items (section = extension) have a NULL item_number.
+primary_key: [version, source_sheet, source_row]
 sources: ['430_']
 columns:
   - name: version
