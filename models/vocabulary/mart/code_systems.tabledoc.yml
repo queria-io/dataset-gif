@@ -13,6 +13,7 @@ description:
 
     - The table does not contain the code values themselves.
     - The Digital Agency collected the entries by searching, so the list is not exhaustive.
+primary_key: [version, source_sheet, source_row]
 sources:
   - id: '490_'
     url: https://github.com/digital-go-jp/GIF/tree/main/490_その他
