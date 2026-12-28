@@ -1,4 +1,5 @@
-$schema: https://tabledoc.queria.io/schemas/table/v1.json
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: vocabulary.code_systems
 title:
   ja: 行政のコード体系
   en: Code systems used by government
